@@ -16,8 +16,8 @@ Successful Run
 
 Symbolic Run
   Open Browser To Main Page
-  Run Code  1 3/ 30Y$
-  Has Successful Output  0.333333333333333314829616256247
+  Run Code  YP15Y$
+  Has Successful Output  3.14159265358979
   [Teardown]  Close Browser
 
 Cancelled Run
