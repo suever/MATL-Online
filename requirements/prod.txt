@@ -28,6 +28,8 @@ ipython==8.39.0
 
 # Octave packages
 sympy==1.5.1
+# sympy 1.5.1 imports distutils, which Python 3.12+ only provides through setuptools
+setuptools==84.2.1
 
 # Database
 alembic==1.20.1

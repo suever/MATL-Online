@@ -14,6 +14,12 @@ Successful Run
   Has Successful Output  3
   [Teardown]  Close Browser
 
+Symbolic Run
+  Open Browser To Main Page
+  Run Code  YP15Y$
+  Has Successful Output  3.14159265358979
+  [Teardown]  Close Browser
+
 Cancelled Run
   Open Browser to Main Page
   Run Code  l`T
