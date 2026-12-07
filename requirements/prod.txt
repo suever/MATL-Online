@@ -13,7 +13,7 @@ jsmin==3.0.1
 # Sockets
 flask_socketio==5.7.2
 python_engineio==4.15.2
-python_socketio==5.18.1
+python_socketio==5.19.0
 
 # Celery
 celery==5.7.0
