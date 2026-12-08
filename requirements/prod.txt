@@ -33,7 +33,7 @@ setuptools==84.2.1
 
 # Database
 alembic==1.20.1
-SQLAlchemy==2.1.9
+SQLAlchemy==2.1.10
 Flask-SQLAlchemy==3.1.1
 psycopg[binary]==3.3.9
 
