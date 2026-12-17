@@ -35,7 +35,7 @@ setuptools==84.2.1
 alembic==1.20.1
 SQLAlchemy==2.1.10
 Flask-SQLAlchemy==3.1.1
-psycopg[binary]==3.3.9
+psycopg[binary]==3.3.10
 
 # App management
 Flask-Migrate==4.1.0
