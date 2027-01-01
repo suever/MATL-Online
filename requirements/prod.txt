@@ -22,7 +22,7 @@ redis==8.2.1
 
 # Octave interaction
 scipy==1.18.1
-numpy==2.5.5
+numpy==2.6.0
 octave-kernel==1.1.1
 ipython==8.39.0
 
